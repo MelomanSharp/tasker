@@ -20,7 +20,7 @@ A simple yet powerful personal task manager with support for **timeless**, **dea
 1. Make sure you have **Python 3.7+** installed.
 2. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/remember-checker.git
+   git clone https://github.com/MelomanSharp/tasker.git
    cd remember-checker
 3. (Optional) Create and activate a virtual environment:
 ```bash
