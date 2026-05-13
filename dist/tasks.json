@@ -1,0 +1,56 @@
+[
+  {
+    "title": "I make this white night was mine again",
+    "done": false,
+    "type": "Бессрочная",
+    "deadline": ""
+  },
+  {
+    "title": "Основы нетворкинга",
+    "done": false,
+    "type": "Бессрочная",
+    "deadline": ""
+  },
+  {
+    "title": "Идея для ML-модели: мимики MSA",
+    "done": false,
+    "type": "Бессрочная",
+    "deadline": ""
+  },
+  {
+    "title": "ML для шаблонных видео в AE",
+    "done": false,
+    "type": "Бессрочная",
+    "deadline": ""
+  },
+  {
+    "title": "Алгоритм для создания карт",
+    "done": false,
+    "type": "Бессрочная",
+    "deadline": ""
+  },
+  {
+    "title": "Стефанова",
+    "done": true,
+    "type": "Бессрочная",
+    "deadline": ""
+  },
+  {
+    "title": "SmartSweep",
+    "done": false,
+    "type": "Бессрочная",
+    "deadline": ""
+  },
+  {
+    "title": "ScavengerBet",
+    "done": false,
+    "type": "Бессрочная",
+    "deadline": ""
+  },
+  {
+    "title": "Оконные функции SQL тренажёр",
+    "done": false,
+    "type": "Бессрочная",
+    "deadline": ""
+  }
+]
